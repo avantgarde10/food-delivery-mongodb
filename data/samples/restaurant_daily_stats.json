@@ -1,0 +1,7 @@
+{
+  "_id": { "$oid": "6b2611a84c1e2b7a90d50001" },
+  "restaurantId": { "$oid": "6a9669e04c1e2b7a90d30001" },
+  "day": "2026-12-19",
+  "ordersDelivered": 17,
+  "revenue": { "$numberLong": "132500" }
+}

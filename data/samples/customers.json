@@ -1,0 +1,11 @@
+{
+  "_id": { "$oid": "6aa7af5c4c1e2b7a90d10001" },
+  "name": "Aigerim Sadykova",
+  "phone": "+77015554216",
+  "email": "aigerim.sadykova@example.com",
+  "registeredAt": { "$date": "2026-09-14T08:25:00Z" },
+  "addresses": [
+    { "label": "Home", "street": "Kabanbay Batyr Ave 42", "apartment": "87", "district": "Yesil" },
+    { "label": "Work", "street": "Dostyk St 16", "apartment": "504", "district": "Yesil" }
+  ]
+}

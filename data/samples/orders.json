@@ -1,0 +1,26 @@
+{
+  "_id": { "$oid": "6b2680484c1e2b7a90d40001" },
+  "status": "on_the_way",
+  "placedAt": { "$date": "2026-12-19T13:02:00Z" },
+  "customer": { "_id": { "$oid": "6aa7af5c4c1e2b7a90d10001" }, "name": "Aigerim Sadykova",
+    "phone": "+77015554216" },
+  "restaurant": { "_id": { "$oid": "6a9669e04c1e2b7a90d30001" }, "name": "Altyn Lagman" },
+  "courier": { "_id": { "$oid": "6a9bc4f84c1e2b7a90d20001" }, "name": "Ruslan Akhmetov",
+    "phone": "+77775553091" },
+  "deliveryAddress": { "street": "Kabanbay Batyr Ave 42", "apartment": "87", "district": "Yesil" },
+  "items": [
+    { "menuItemId": { "$oid": "6a9669e04c1e2b7a90d3a001" }, "name": "Guiru lagman",
+      "price": 2400, "quantity": 2 },
+    { "menuItemId": { "$oid": "6a9669e04c1e2b7a90d3a002" }, "name": "Beef samsa",
+      "price": 700, "quantity": 3 }
+  ],
+  "itemsTotal": 6900,
+  "deliveryFee": 700,
+  "total": 7600,
+  "statusHistory": [
+    { "status": "placed", "at": { "$date": "2026-12-19T13:02:00Z" } },
+    { "status": "accepted", "at": { "$date": "2026-12-19T13:04:00Z" } },
+    { "status": "cooking", "at": { "$date": "2026-12-19T13:07:00Z" } },
+    { "status": "on_the_way", "at": { "$date": "2026-12-19T13:31:00Z" } }
+  ]
+}

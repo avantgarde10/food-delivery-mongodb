@@ -1,0 +1,11 @@
+{
+  "_id": { "$oid": "6a9bc4f84c1e2b7a90d20001" },
+  "name": "Ruslan Akhmetov",
+  "phone": "+77775553091",
+  "vehicle": "bicycle",
+  "status": "busy",
+  "lastLocation": {
+    "point": { "type": "Point", "coordinates": [71.4182, 51.1069] },
+    "updatedAt": { "$date": "2026-12-19T13:41:20Z" }
+  }
+}

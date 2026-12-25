@@ -1,0 +1,17 @@
+{
+  "_id": { "$oid": "6a9669e04c1e2b7a90d30001" },
+  "name": "Altyn Lagman",
+  "cuisines": ["Uyghur", "Central Asian"],
+  "district": "Yesil",
+  "address": "Mangilik El Ave 28",
+  "phone": "+77172554018",
+  "isOpen": true,
+  "menu": [
+    { "_id": { "$oid": "6a9669e04c1e2b7a90d3a001" }, "name": "Guiru lagman", "category": "Main",
+      "price": 2400, "available": true },
+    { "_id": { "$oid": "6a9669e04c1e2b7a90d3a002" }, "name": "Beef samsa", "category": "Bakery",
+      "price": 700, "available": true },
+    { "_id": { "$oid": "6a9669e04c1e2b7a90d3a003" }, "name": "Tashkent tea, 1 l", "category": "Drinks",
+      "price": 1300, "available": false }
+  ]
+}
