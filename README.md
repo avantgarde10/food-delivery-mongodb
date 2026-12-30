@@ -7,10 +7,11 @@ Team: Nurmagambetov Daniyar, Batyrbek Isabek, Bimagambet Miras.
 ## Repository structure
 
 - `schema/`: collection creation script with `$jsonSchema` + `$expr` validators, indexes, and a validation error test
-- `data/`: synthetic data generator, generated Extended JSON datasets, `insertMany` loader, and `$lookup` reference check
+- `data/`: data generator, generated Extended JSON datasets, loading scripts, and `$lookup` reference check (see [data/README.md](data/README.md))
+- `data/samples/`: one sample document per collection, in MongoDB Extended JSON
 - `queries/midterm/`: midterm queries (`q01`–`q12`), one file per query
 - `app/`: Node.js application script demonstrating database reads and writes
-- `docs/a3/`: Assignment 3 ERD and CRD diagrams (PNG and draw.io)
+- `docs/a3/`: Assignment 3 ERD and CRD diagrams (PNG and editable draw.io files)
 - `docs/midterm/`: midterm report sections
 
 ## Tools and versions
