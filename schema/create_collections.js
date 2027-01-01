@@ -94,7 +94,7 @@ db.createCollection("customers", {
         },
       },
       {
-        $expr: { $lte: ["$registeredAt", "$$NOW"] },
+        $expr: { $lte: ["$registeredAt", { $add: [{ $toDate: "$_id" }, 60000] }] },
       },
     ],
   },
@@ -146,7 +146,7 @@ db.createCollection("couriers", {
         $expr: {
           $or: [
             { $eq: [{ $type: "$lastLocation" }, "missing"] },
-            { $lte: ["$lastLocation.updatedAt", "$$NOW"] },
+            { $lte: ["$lastLocation.updatedAt", { $toDate: "2100-01-01" }] },
           ],
         },
       },
@@ -260,7 +260,7 @@ db.createCollection("orders", {
         $expr: {
           $and: [
             { $eq: ["$total", { $add: ["$itemsTotal", "$deliveryFee"] }] },
-            { $lte: ["$placedAt", "$$NOW"] },
+            { $lte: ["$placedAt", { $add: [{ $toDate: "$_id" }, 60000] }] },
           ],
         },
       },

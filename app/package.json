@@ -1,0 +1,7 @@
+{
+  "name": "food-delivery-app",
+  "private": true,
+  "scripts": { "start": "node index.js" },
+  "dependencies": { "mongodb": "^6.0.0" },
+  "engines": { "node": ">=18" }
+}
